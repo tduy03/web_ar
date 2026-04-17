@@ -62,7 +62,7 @@ export default function ARTestNewModel() {
   const [cameraReady, setCameraReady] = useState(false)
   
   // THAY ĐỔI ĐƯỜNG DẪN NÀY THÀNH FILE CỦA BẠN
-  const MODEL_PATH = "/models/bird_animations_alex.glb"  // ← SỬA TÊN FILE
+  const MODEL_PATH = "/models/Pigeon.glb"  // ← SỬA TÊN FILE
   
   useEffect(() => {
     const startCamera = async () => {
